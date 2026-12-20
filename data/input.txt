@@ -3,70 +3,70 @@
 # 사이트의 '✏️ 숫자 입력 도우미'에서 만들면 편해요.
 
 # ── RE : WIND (2021-12-17)
-이세계아이돌 | RE : WIND | 64,406,063
-이세계아이돌 | RE : WIND (Inst.) | 8,402,207
+이세계아이돌 | RE : WIND | 64,412,643
+이세계아이돌 | RE : WIND (Inst.) | 8,402,290
 
 # ── 겨울봄 (2022-03-11)
-이세계아이돌 | 겨울봄 | 50,591,192
-이세계아이돌 | 겨울봄 (Inst.) | 7,555,983
+이세계아이돌 | 겨울봄 | 50,593,940
+이세계아이돌 | 겨울봄 (Inst.) | 7,556,054
 
 # ── LOCKDOWN (2023-06-22)
-이세계아이돌 | LOCKDOWN | 52,275,832
-이세계아이돌 | LOCKDOWN (Inst.) | 9,915,326
+이세계아이돌 | LOCKDOWN | 52,277,285
+이세계아이돌 | LOCKDOWN (Inst.) | 9,915,398
 
 # ── Another World (2023-07-21)
-이세계아이돌 | Another World | 42,448,844
-이세계아이돌 | Another World (Inst.) | 8,809,923
+이세계아이돌 | Another World | 42,451,276
+이세계아이돌 | Another World (Inst.) | 8,810,121
 
 # ── KIDDING (2023-08-18)
-이세계아이돌 | KIDDING | 84,786,325
-이세계아이돌 | KIDDING (Inst.) | 6,203,706
+이세계아이돌 | KIDDING | 84,947,396
+이세계아이돌 | KIDDING (Inst.) | 6,203,778
 
 # ── 이세계 페스티벌 (2023-09-24)
-이세계아이돌 | OVER | 43,301,247
-이세계아이돌 | Superhero | 42,821,964
-이세계아이돌 | OVER (inst.) | 5,114,493
-이세계아이돌 | Superhero (inst.) | 5,069,522
+이세계아이돌 | OVER | 43,302,165
+이세계아이돌 | Superhero | 42,825,569
+이세계아이돌 | OVER (inst.) | 5,114,558
+이세계아이돌 | Superhero (inst.) | 5,069,603
 
 # ── SYZYGY (2025-03-20)
-이세계아이돌 | SYZYGY | 13,613,730
-이세계아이돌 | SYZYGY (Inst.) | 1,867,923
+이세계아이돌 | SYZYGY | 13,616,002
+이세계아이돌 | SYZYGY (Inst.) | 1,867,995
 
 # ── Misty Rainbow (2025-04-25)
-이세계아이돌 | Misty Rainbow | 19,506,529
-이세계아이돌 | Misty Rainbow (Inst.) | 1,385,538
+이세계아이돌 | Misty Rainbow | 19,511,174
+이세계아이돌 | Misty Rainbow (Inst.) | 1,385,608
 
 # ── Stargazers (2025-05-18)
-이세계아이돌 | Stargazers [Stargazers] | 17,799,980
-이세계아이돌 | ELEVATE [Stargazers] | 13,778,342
-이세계아이돌 | MEMORY [Stargazers] | 13,785,353
-이세계아이돌 | Stargazers (Inst.) | 735,183
-이세계아이돌 | ELEVATE (Inst.) | 722,055
-이세계아이돌 | MEMORY (Inst.) | 719,632
+이세계아이돌 | Stargazers [Stargazers] | 17,801,997
+이세계아이돌 | ELEVATE [Stargazers] | 13,779,489
+이세계아이돌 | MEMORY [Stargazers] | 13,786,685
+이세계아이돌 | Stargazers (Inst.) | 735,261
+이세계아이돌 | ELEVATE (Inst.) | 722,147
+이세계아이돌 | MEMORY (Inst.) | 719,707
 
 # ── Be My Light (2025-11-03)
-이세계아이돌 | Be My Light | 24,998,152
-이세계아이돌 | Nameless | 22,812,128
-이세계아이돌 | Stargazers [Be My Light] | 10,587,980
-이세계아이돌 | ELEVATE [Be My Light] | 8,665,802
-이세계아이돌 | MEMORY [Be My Light] | 8,191,649
-이세계아이돌 | Be My Light (Inst.) | 136,072
-이세계아이돌 | Nameless (Inst.) | 135,006
+이세계아이돌 | Be My Light | 25,036,289
+이세계아이돌 | Nameless | 22,852,363
+이세계아이돌 | Stargazers [Be My Light] | 10,591,477
+이세계아이돌 | ELEVATE [Be My Light] | 8,666,513
+이세계아이돌 | MEMORY [Be My Light] | 8,193,777
+이세계아이돌 | Be My Light (Inst.) | 136,139
+이세계아이돌 | Nameless (Inst.) | 135,086
 
 # ── 화이트 (White) (2025-12-19)
-이세계아이돌 | 화이트 (White) | 18,988,953
+이세계아이돌 | 화이트 (White) | 19,020,827
 
 # ── Smile For You (2026-06-19)
-이세계아이돌 | Smile For You | 14,447,864
+이세계아이돌 | Smile For You | 14,479,833
 
 # ── Across Dimensions (2026-11-09)
-이세계아이돌 | 연애세포 (恋愛細胞) | 7,076,829
-이세계아이돌 | REBELS | 14,271,975
-이세계아이돌 | BACK 2 THE FUTURE | 5,638,276
-이세계아이돌 | ANTI-HERO | 5,613,763
-이세계아이돌 | Dream Residue | 4,417,002
+이세계아이돌 | 연애세포 (恋愛細胞) | 7,141,888
+이세계아이돌 | REBELS | 14,492,154
+이세계아이돌 | BACK 2 THE FUTURE | 5,695,360
+이세계아이돌 | ANTI-HERO | 5,671,576
+이세계아이돌 | Dream Residue | 4,469,544
 
 # ── NO CAT, NO LIFE! (2026-09-28)
-고세구 《NO CAT, NO LIFE!》 | 고양이가 세상을 구한다! | 6,500,384
-고세구 《NO CAT, NO LIFE!》 | Your Turn | 3,811,151
-고세구 《NO CAT, NO LIFE!》 | PUMP JUMP BUMP | 3,819,298
+고세구 《NO CAT, NO LIFE!》 | 고양이가 세상을 구한다! | 6,541,717
+고세구 《NO CAT, NO LIFE!》 | Your Turn | 3,815,748
+고세구 《NO CAT, NO LIFE!》 | PUMP JUMP BUMP | 3,822,590
