@@ -7829,6 +7829,267 @@
      "carried": false
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "input_at": "2026-12-25T20:53:40+09:00",
+   "taken_at": "2026-12-25T20:53:51+09:00",
+   "group_order": [
+    "이세계아이돌",
+    "고세구 《NO CAT, NO LIFE!》"
+   ],
+   "totals": {
+    "이세계아이돌": 666428552,
+    "고세구 《NO CAT, NO LIFE!》": 14424041
+   },
+   "songs": [
+    {
+     "group": "이세계아이돌",
+     "title": "RE : WIND",
+     "count": 64444561,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "RE : WIND (Inst.)",
+     "count": 8402722,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "겨울봄",
+     "count": 50611550,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "겨울봄 (Inst.)",
+     "count": 7556402,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "LOCKDOWN",
+     "count": 52290368,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "LOCKDOWN (Inst.)",
+     "count": 9915768,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Another World",
+     "count": 42467185,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Another World (Inst.)",
+     "count": 8810884,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "KIDDING",
+     "count": 85770464,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "KIDDING (Inst.)",
+     "count": 6204133,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "OVER",
+     "count": 43309567,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Superhero",
+     "count": 42835678,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "OVER (inst.)",
+     "count": 5114898,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Superhero (inst.)",
+     "count": 5069971,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "SYZYGY",
+     "count": 13624462,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "SYZYGY (Inst.)",
+     "count": 1868333,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Misty Rainbow",
+     "count": 19529926,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Misty Rainbow (Inst.)",
+     "count": 1385932,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Stargazers [Stargazers]",
+     "count": 17811653,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "ELEVATE [Stargazers]",
+     "count": 13784840,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "MEMORY [Stargazers]",
+     "count": 13792957,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Stargazers (Inst.)",
+     "count": 735588,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "ELEVATE (Inst.)",
+     "count": 722506,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "MEMORY (Inst.)",
+     "count": 720038,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Be My Light",
+     "count": 25237089,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Nameless",
+     "count": 23053498,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Stargazers [Be My Light]",
+     "count": 10603964,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "ELEVATE [Be My Light]",
+     "count": 8675327,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "MEMORY [Be My Light]",
+     "count": 8208032,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Be My Light (Inst.)",
+     "count": 136531,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Nameless (Inst.)",
+     "count": 135436,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "화이트 (White)",
+     "count": 19189269,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Smile For You",
+     "count": 14646626,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "연애세포 (恋愛細胞)",
+     "count": 7471011,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "REBELS",
+     "count": 15608707,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "BACK 2 THE FUTURE",
+     "count": 5985143,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "ANTI-HERO",
+     "count": 5963173,
+     "carried": false
+    },
+    {
+     "group": "이세계아이돌",
+     "title": "Dream Residue",
+     "count": 4734360,
+     "carried": false
+    },
+    {
+     "group": "고세구 《NO CAT, NO LIFE!》",
+     "title": "고양이가 세상을 구한다!",
+     "count": 6756235,
+     "carried": false
+    },
+    {
+     "group": "고세구 《NO CAT, NO LIFE!》",
+     "title": "Your Turn",
+     "count": 3832025,
+     "carried": false
+    },
+    {
+     "group": "고세구 《NO CAT, NO LIFE!》",
+     "title": "PUMP JUMP BUMP",
+     "count": 3835781,
+     "carried": false
+    }
+   ]
   }
  ]
 }
