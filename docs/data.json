@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-31T23:47:25+09:00",
- "confirmed_date": "2026-12-31",
- "basis_at": "2026-12-31T23:46:59+09:00",
+ "generated_at": "2027-01-01T22:29:16+09:00",
+ "confirmed_date": "2027-01-01",
+ "basis_at": "2027-01-01T22:28:45+09:00",
  "site_url": "https://sanaiparkminki.github.io/ISEGYE-IDOL-MELON-BILLIONS-CLUB/",
  "events": [
   {
-   "group": "이세계아이돌",
-   "title": "Dream Residue",
-   "target": 5000000,
-   "text": "「Dream Residue」 500만 회 돌파!"
+   "group": "고세구 《NO CAT, NO LIFE!》",
+   "title": "고양이가 세상을 구한다!",
+   "target": 7000000,
+   "text": "「고양이가 세상을 구한다!」 700만 회 돌파!"
   }
  ],
  "releases": [
@@ -86,12 +86,12 @@
  "groups": [
   {
    "name": "이세계아이돌",
-   "total": 670776039,
-   "prev_total": 670075356,
-   "prev_date": "2026-12-30",
+   "total": 671453907,
+   "prev_total": 670776039,
+   "prev_date": "2026-12-31",
    "gap_days": 1,
-   "delta": 700683,
-   "delta_per_day": 700683,
+   "delta": 677868,
+   "delta_per_day": 677868,
    "series": [
     {
      "date": "2026-11-25",
@@ -277,46 +277,51 @@
      "date": "2026-12-31",
      "at": "2026-12-31T23:46:59+09:00",
      "total": 670776039
+    },
+    {
+     "date": "2027-01-01",
+     "at": "2027-01-01T22:28:45+09:00",
+     "total": 671453907
     }
    ],
    "summary": {
-    "week": 5157194,
-    "prev_week": 5694141,
-    "month": 28349090,
-    "month_label": "12월",
-    "prev_month": null,
-    "prev_month_label": "11월"
+    "week": 5025355,
+    "prev_week": 5660836,
+    "month": 677868,
+    "month_label": "1월",
+    "prev_month": 28349090,
+    "prev_month_label": "12월"
    },
    "weekly": {
     "start": "2026-12-25",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "base_date": "2026-12-25",
-    "complete": false,
+    "complete": true,
     "partial": false,
-    "days": 6,
-    "gain": 4347487,
-    "per_day": 724581,
+    "days": 7,
+    "gain": 5025355,
+    "per_day": 717908,
     "prev_gain": 5660836,
     "top": [
      {
       "title": "REBELS",
-      "gain": 1201114
+      "gain": 1386396
      },
      {
       "title": "KIDDING",
-      "gain": 870381
+      "gain": 1005314
      },
      {
       "title": "연애세포 (恋愛細胞)",
-      "gain": 357914
+      "gain": 414395
      },
      {
       "title": "ANTI-HERO",
-      "gain": 316980
+      "gain": 367854
      },
      {
       "title": "BACK 2 THE FUTURE",
-      "gain": 315714
+      "gain": 365560
      }
     ]
    },
@@ -324,131 +329,131 @@
     "label": "멜론 빌리언스 클럽",
     "target": 1000000000,
     "done": false,
-    "remaining": 329223961,
-    "progress": 0.670776039,
+    "remaining": 328546093,
+    "progress": 0.671453907,
     "passed": [],
-    "avg_daily": 736742,
+    "avg_daily": 717908,
     "pace_days": 7,
-    "days_left": 447,
-    "eta_date": "2028-03-22"
+    "days_left": 458,
+    "eta_date": "2028-04-03"
    },
    "albums": [
     {
      "album": "이세계 페스티벌",
      "released": "2023-09-24",
-     "total": 96340900,
-     "inst_total": 10185612,
+     "total": 96342896,
+     "inst_total": 10185771,
      "songs": 4,
-     "share": 0.14362603074436892
+     "share": 0.14348400537343214
     },
     {
      "album": "KIDDING",
      "released": "2023-08-18",
-     "total": 92845390,
-     "inst_total": 6204545,
+     "total": 92980416,
+     "inst_total": 6204638,
      "songs": 2,
-     "share": 0.13841488753595743
+     "share": 0.1384762453992244
     },
     {
      "album": "Be My Light",
      "released": "2025-11-03",
-     "total": 76525158,
-     "inst_total": 272766,
+     "total": 76599572,
+     "inst_total": 272935,
      "songs": 7,
-     "share": 0.11408451338554745
+     "share": 0.11408016425467013
     },
     {
      "album": "RE : WIND",
      "released": "2021-12-17",
-     "total": 72882048,
-     "inst_total": 8403267,
+     "total": 72887733,
+     "inst_total": 8403410,
      "songs": 2,
-     "share": 0.10865332653899404
+     "share": 0.10855210199856652
     },
     {
      "album": "LOCKDOWN",
      "released": "2023-06-22",
-     "total": 62219840,
-     "inst_total": 9916170,
+     "total": 62223781,
+     "inst_total": 9916256,
      "songs": 2,
-     "share": 0.09275799429681178
+     "share": 0.09267021958068672
     },
     {
      "album": "겨울봄",
      "released": "2022-03-11",
-     "total": 58187201,
-     "inst_total": 7556789,
+     "total": 58188766,
+     "inst_total": 7556870,
      "songs": 2,
-     "share": 0.08674609350498878
+     "share": 0.08666084952872274
     },
     {
      "album": "Another World",
      "released": "2023-07-21",
-     "total": 51295093,
-     "inst_total": 8811283,
+     "total": 51296316,
+     "inst_total": 8811379,
      "songs": 2,
-     "share": 0.07647126614193206
+     "share": 0.07639588580128703
     },
     {
      "album": "Stargazers",
      "released": "2025-05-18",
-     "total": 47593290,
-     "inst_total": 2179248,
+     "total": 47597930,
+     "inst_total": 2179487,
      "songs": 6,
-     "share": 0.07095257915138498
+     "share": 0.0708878591721412
     },
     {
      "album": "Across Dimensions",
      "released": "2026-11-09",
-     "total": 42238927,
+     "total": 42626083,
      "inst_total": 0,
      "songs": 5,
-     "share": 0.06297023826755982
+     "share": 0.06348326006538525
     },
     {
      "album": "Misty Rainbow",
      "released": "2025-04-25",
-     "total": 20936539,
-     "inst_total": 1386295,
+     "total": 20938320,
+     "inst_total": 1386375,
      "songs": 2,
-     "share": 0.03121241335813428
+     "share": 0.031183555239928034
     },
     {
      "album": "화이트 (White)",
      "released": "2025-12-19",
-     "total": 19376508,
+     "total": 19404816,
      "inst_total": 0,
      "songs": 1,
-     "share": 0.028886702674840177
+     "share": 0.028899699290900097
     },
     {
      "album": "SYZYGY",
      "released": "2025-03-20",
-     "total": 15502749,
-     "inst_total": 1868695,
+     "total": 15505954,
+     "inst_total": 1868778,
      "songs": 2,
-     "share": 0.023111661864236625
+     "share": 0.023093102651348486
     },
     {
      "album": "Smile For You",
      "released": "2026-06-19",
-     "total": 14832396,
+     "total": 14861324,
      "inst_total": 0,
      "songs": 1,
-     "share": 0.022112292535243643
+     "share": 0.02213305164370724
     }
    ],
-   "inst_share": 0.08465518548434614,
+   "inst_share": 0.084571551982942,
    "focus": {
     "title": "연애세포 (恋愛細胞)",
     "next": {
      "target": 8000000,
      "label": "800만",
-     "remaining": 171075,
-     "days": 3,
+     "remaining": 114594,
+     "days": 2,
      "eta": "2027-01-03"
     },
-    "count": 7828925
+    "count": 7885406
    },
    "songs": [
     {
@@ -458,18 +463,18 @@
      "released": "2021-12-17",
      "link": "https://www.melon.com/song/detail.htm?songId=34421197",
      "inst": false,
-     "count": 64478781,
-     "prev_count": 64473192,
+     "count": 64484323,
+     "prev_count": 64478781,
      "carried": false,
-     "delta": 5589,
-     "delta_per_day": 5589,
-     "avg_daily": 5836,
+     "delta": 5542,
+     "delta_per_day": 5542,
+     "avg_daily": 5680,
      "next": {
       "target": 70000000,
       "label": "7천만",
-      "remaining": 5521219,
-      "days": 947,
-      "eta": "2029-08-04"
+      "remaining": 5515677,
+      "days": 972,
+      "eta": "2029-08-30"
      }
     },
     {
@@ -479,18 +484,18 @@
      "released": "2021-12-17",
      "link": "https://www.melon.com/song/detail.htm?songId=34421198",
      "inst": true,
-     "count": 8403267,
-     "prev_count": 8403169,
+     "count": 8403410,
+     "prev_count": 8403267,
      "carried": false,
-     "delta": 98,
-     "delta_per_day": 98,
-     "avg_daily": 91,
+     "delta": 143,
+     "delta_per_day": 143,
+     "avg_daily": 98,
      "next": {
       "target": 9000000,
       "label": "900만",
-      "remaining": 596733,
-      "days": 6558,
-      "eta": "2044-12-14"
+      "remaining": 596590,
+      "days": 6088,
+      "eta": "2043-09-02"
      }
     },
     {
@@ -500,18 +505,18 @@
      "released": "2022-03-11",
      "link": "https://www.melon.com/song/detail.htm?songId=34748940",
      "inst": false,
-     "count": 50630412,
-     "prev_count": 50628966,
+     "count": 50631896,
+     "prev_count": 50630412,
      "carried": false,
-     "delta": 1446,
-     "delta_per_day": 1446,
-     "avg_daily": 3361,
+     "delta": 1484,
+     "delta_per_day": 1484,
+     "avg_daily": 2907,
      "next": {
       "target": 60000000,
       "label": "6천만",
-      "remaining": 9369588,
-      "days": 2788,
-      "eta": "2034-08-19"
+      "remaining": 9368104,
+      "days": 3224,
+      "eta": "2035-10-30"
      }
     },
     {
@@ -521,18 +526,18 @@
      "released": "2022-03-11",
      "link": "https://www.melon.com/song/detail.htm?songId=34748941",
      "inst": true,
-     "count": 7556789,
-     "prev_count": 7556714,
+     "count": 7556870,
+     "prev_count": 7556789,
      "carried": false,
-     "delta": 75,
-     "delta_per_day": 75,
-     "avg_daily": 65,
+     "delta": 81,
+     "delta_per_day": 81,
+     "avg_daily": 67,
      "next": {
       "target": 8000000,
       "label": "800만",
-      "remaining": 443211,
-      "days": 6819,
-      "eta": "2045-09-01"
+      "remaining": 443130,
+      "days": 6715,
+      "eta": "2045-05-21"
      }
     },
     {
@@ -542,18 +547,18 @@
      "released": "2023-06-22",
      "link": "https://www.melon.com/song/detail.htm?songId=36549241",
      "inst": false,
-     "count": 52303670,
-     "prev_count": 52299775,
+     "count": 52307525,
+     "prev_count": 52303670,
      "carried": false,
-     "delta": 3895,
-     "delta_per_day": 3895,
-     "avg_daily": 2122,
+     "delta": 3855,
+     "delta_per_day": 3855,
+     "avg_daily": 2451,
      "next": {
       "target": 60000000,
       "label": "6천만",
-      "remaining": 7696330,
-      "days": 3627,
-      "eta": "2036-12-05"
+      "remaining": 7692475,
+      "days": 3139,
+      "eta": "2035-08-06"
      }
     },
     {
@@ -563,18 +568,18 @@
      "released": "2023-06-22",
      "link": "https://www.melon.com/song/detail.htm?songId=36549242",
      "inst": true,
-     "count": 9916170,
-     "prev_count": 9916091,
+     "count": 9916256,
+     "prev_count": 9916170,
      "carried": false,
-     "delta": 79,
-     "delta_per_day": 79,
-     "avg_daily": 68,
+     "delta": 86,
+     "delta_per_day": 86,
+     "avg_daily": 70,
      "next": {
       "target": 10000000,
       "label": "1천만",
-      "remaining": 83830,
-      "days": 1233,
-      "eta": "2030-05-17"
+      "remaining": 83744,
+      "days": 1214,
+      "eta": "2030-04-29"
      }
     },
     {
@@ -584,18 +589,18 @@
      "released": "2023-07-21",
      "link": "https://www.melon.com/song/detail.htm?songId=36634860",
      "inst": false,
-     "count": 42483810,
-     "prev_count": 42482726,
+     "count": 42484937,
+     "prev_count": 42483810,
      "carried": false,
-     "delta": 1084,
-     "delta_per_day": 1084,
-     "avg_daily": 2969,
+     "delta": 1127,
+     "delta_per_day": 1127,
+     "avg_daily": 2536,
      "next": {
       "target": 50000000,
       "label": "5천만",
-      "remaining": 7516190,
-      "days": 2533,
-      "eta": "2033-12-07"
+      "remaining": 7515063,
+      "days": 2964,
+      "eta": "2035-02-12"
      }
     },
     {
@@ -605,18 +610,18 @@
      "released": "2023-07-21",
      "link": "https://www.melon.com/song/detail.htm?songId=36634861",
      "inst": true,
-     "count": 8811283,
-     "prev_count": 8811204,
+     "count": 8811379,
+     "prev_count": 8811283,
      "carried": false,
-     "delta": 79,
-     "delta_per_day": 79,
-     "avg_daily": 72,
+     "delta": 96,
+     "delta_per_day": 96,
+     "avg_daily": 71,
      "next": {
       "target": 9000000,
       "label": "900만",
-      "remaining": 188717,
-      "days": 2658,
-      "eta": "2034-04-11"
+      "remaining": 188621,
+      "days": 2695,
+      "eta": "2034-05-19"
      }
     },
     {
@@ -626,18 +631,18 @@
      "released": "2023-08-18",
      "link": "https://www.melon.com/song/detail.htm?songId=36710003",
      "inst": false,
-     "count": 86640845,
-     "prev_count": 86501435,
+     "count": 86775778,
+     "prev_count": 86640845,
      "carried": false,
-     "delta": 139410,
-     "delta_per_day": 139410,
-     "avg_daily": 147941,
+     "delta": 134933,
+     "delta_per_day": 134933,
+     "avg_daily": 143616,
      "next": {
       "target": 90000000,
       "label": "9천만",
-      "remaining": 3359155,
+      "remaining": 3224222,
       "days": 23,
-      "eta": "2027-01-23"
+      "eta": "2027-01-24"
      }
     },
     {
@@ -647,18 +652,18 @@
      "released": "2023-08-18",
      "link": "https://www.melon.com/song/detail.htm?songId=36710004",
      "inst": true,
-     "count": 6204545,
-     "prev_count": 6204464,
+     "count": 6204638,
+     "prev_count": 6204545,
      "carried": false,
-     "delta": 81,
-     "delta_per_day": 81,
-     "avg_daily": 69,
+     "delta": 93,
+     "delta_per_day": 93,
+     "avg_daily": 72,
      "next": {
       "target": 7000000,
       "label": "700만",
-      "remaining": 795455,
-      "days": 11529,
-      "eta": "2058-07-25"
+      "remaining": 795362,
+      "days": 11047,
+      "eta": "2057-03-31"
      }
     },
     {
@@ -668,18 +673,18 @@
      "released": "2023-09-24",
      "link": "https://www.melon.com/song/detail.htm?songId=36820644",
      "inst": false,
-     "count": 43314831,
-     "prev_count": 43313903,
+     "count": 43315785,
+     "prev_count": 43314831,
      "carried": false,
-     "delta": 928,
-     "delta_per_day": 928,
-     "avg_daily": 885,
+     "delta": 954,
+     "delta_per_day": 954,
+     "avg_daily": 888,
      "next": {
       "target": 50000000,
       "label": "5천만",
-      "remaining": 6685169,
-      "days": 7563,
-      "eta": "2047-09-15"
+      "remaining": 6684215,
+      "days": 7528,
+      "eta": "2047-08-12"
      }
     },
     {
@@ -689,18 +694,18 @@
      "released": "2023-09-24",
      "link": "https://www.melon.com/song/detail.htm?songId=36820645",
      "inst": false,
-     "count": 42840457,
-     "prev_count": 42839631,
+     "count": 42841340,
+     "prev_count": 42840457,
      "carried": false,
-     "delta": 826,
-     "delta_per_day": 826,
-     "avg_daily": 1238,
+     "delta": 883,
+     "delta_per_day": 883,
+     "avg_daily": 809,
      "next": {
       "target": 50000000,
       "label": "5천만",
-      "remaining": 7159543,
-      "days": 5784,
-      "eta": "2042-11-01"
+      "remaining": 7158660,
+      "days": 8860,
+      "eta": "2051-04-05"
      }
     },
     {
@@ -710,18 +715,18 @@
      "released": "2023-09-24",
      "link": "https://www.melon.com/song/detail.htm?songId=36820646",
      "inst": true,
-     "count": 5115268,
-     "prev_count": 5115196,
+     "count": 5115348,
+     "prev_count": 5115268,
      "carried": false,
-     "delta": 72,
-     "delta_per_day": 72,
-     "avg_daily": 62,
+     "delta": 80,
+     "delta_per_day": 80,
+     "avg_daily": 64,
      "next": {
       "target": 6000000,
       "label": "600만",
-      "remaining": 884732,
-      "days": 14270,
-      "eta": "2066-01-25"
+      "remaining": 884652,
+      "days": 13823,
+      "eta": "2064-11-05"
      }
     },
     {
@@ -731,18 +736,18 @@
      "released": "2023-09-24",
      "link": "https://www.melon.com/song/detail.htm?songId=36820647",
      "inst": true,
-     "count": 5070344,
-     "prev_count": 5070274,
+     "count": 5070423,
+     "prev_count": 5070344,
      "carried": false,
-     "delta": 70,
-     "delta_per_day": 70,
-     "avg_daily": 67,
+     "delta": 79,
+     "delta_per_day": 79,
+     "avg_daily": 65,
      "next": {
       "target": 6000000,
       "label": "600만",
-      "remaining": 929656,
-      "days": 13876,
-      "eta": "2064-12-27"
+      "remaining": 929577,
+      "days": 14525,
+      "eta": "2066-10-08"
      }
     },
     {
@@ -752,18 +757,18 @@
      "released": "2025-03-20",
      "link": "https://www.melon.com/song/detail.htm?songId=38684087",
      "inst": false,
-     "count": 13634054,
-     "prev_count": 13630911,
+     "count": 13637176,
+     "prev_count": 13634054,
      "carried": false,
-     "delta": 3143,
-     "delta_per_day": 3143,
-     "avg_daily": 1505,
+     "delta": 3122,
+     "delta_per_day": 3122,
+     "avg_daily": 1816,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 6365946,
-      "days": 4233,
-      "eta": "2038-08-03"
+      "remaining": 6362824,
+      "days": 3504,
+      "eta": "2036-08-05"
      }
     },
     {
@@ -773,18 +778,18 @@
      "released": "2025-03-20",
      "link": "https://www.melon.com/song/detail.htm?songId=38684088",
      "inst": true,
-     "count": 1868695,
-     "prev_count": 1868631,
+     "count": 1868778,
+     "prev_count": 1868695,
      "carried": false,
-     "delta": 64,
-     "delta_per_day": 64,
-     "avg_daily": 62,
+     "delta": 83,
+     "delta_per_day": 83,
+     "avg_daily": 64,
      "next": {
       "target": 2000000,
       "label": "200만",
-      "remaining": 131305,
-      "days": 2118,
-      "eta": "2032-10-18"
+      "remaining": 131222,
+      "days": 2083,
+      "eta": "2032-09-14"
      }
     },
     {
@@ -794,18 +799,18 @@
      "released": "2025-04-25",
      "link": "https://www.melon.com/song/detail.htm?songId=38852970",
      "inst": false,
-     "count": 19550244,
-     "prev_count": 19548625,
+     "count": 19551945,
+     "prev_count": 19550244,
      "carried": false,
-     "delta": 1619,
-     "delta_per_day": 1619,
-     "avg_daily": 3598,
+     "delta": 1701,
+     "delta_per_day": 1701,
+     "avg_daily": 3146,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 449756,
-      "days": 126,
-      "eta": "2027-05-06"
+      "remaining": 448055,
+      "days": 143,
+      "eta": "2027-05-24"
      }
     },
     {
@@ -815,18 +820,18 @@
      "released": "2025-04-25",
      "link": "https://www.melon.com/song/detail.htm?songId=38852971",
      "inst": true,
-     "count": 1386295,
-     "prev_count": 1386224,
+     "count": 1386375,
+     "prev_count": 1386295,
      "carried": false,
-     "delta": 71,
-     "delta_per_day": 71,
-     "avg_daily": 62,
+     "delta": 80,
+     "delta_per_day": 80,
+     "avg_daily": 63,
      "next": {
       "target": 2000000,
       "label": "200만",
-      "remaining": 613705,
-      "days": 10061,
-      "eta": "2054-07-18"
+      "remaining": 613625,
+      "days": 9741,
+      "eta": "2053-09-02"
      }
     },
     {
@@ -836,18 +841,18 @@
      "released": "2025-05-18",
      "link": "https://www.melon.com/song/detail.htm?songId=38958780",
      "inst": false,
-     "count": 17822791,
-     "prev_count": 17820750,
+     "count": 17824793,
+     "prev_count": 17822791,
      "carried": false,
-     "delta": 2041,
-     "delta_per_day": 2041,
-     "avg_daily": 1868,
+     "delta": 2002,
+     "delta_per_day": 2002,
+     "avg_daily": 1877,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 2177209,
-      "days": 1166,
-      "eta": "2030-03-11"
+      "remaining": 2175207,
+      "days": 1159,
+      "eta": "2030-03-05"
      }
     },
     {
@@ -857,18 +862,18 @@
      "released": "2025-05-18",
      "link": "https://www.melon.com/song/detail.htm?songId=38958781",
      "inst": false,
-     "count": 13791071,
-     "prev_count": 13789948,
+     "count": 13792187,
+     "prev_count": 13791071,
      "carried": false,
-     "delta": 1123,
-     "delta_per_day": 1123,
-     "avg_daily": 1042,
+     "delta": 1116,
+     "delta_per_day": 1116,
+     "avg_daily": 1050,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 6208929,
-      "days": 5965,
-      "eta": "2043-05-01"
+      "remaining": 6207813,
+      "days": 5918,
+      "eta": "2043-03-16"
      }
     },
     {
@@ -878,18 +883,18 @@
      "released": "2025-05-18",
      "link": "https://www.melon.com/song/detail.htm?songId=38958782",
      "inst": false,
-     "count": 13800180,
-     "prev_count": 13798938,
+     "count": 13801463,
+     "prev_count": 13800180,
      "carried": false,
-     "delta": 1242,
-     "delta_per_day": 1242,
-     "avg_daily": 1218,
+     "delta": 1283,
+     "delta_per_day": 1283,
+     "avg_daily": 1215,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 6199820,
-      "days": 5091,
-      "eta": "2040-12-08"
+      "remaining": 6198537,
+      "days": 5102,
+      "eta": "2040-12-20"
      }
     },
     {
@@ -899,18 +904,18 @@
      "released": "2025-05-18",
      "link": "https://www.melon.com/song/detail.htm?songId=38958783",
      "inst": true,
-     "count": 735958,
-     "prev_count": 735889,
+     "count": 736037,
+     "prev_count": 735958,
      "carried": false,
-     "delta": 69,
-     "delta_per_day": 69,
-     "avg_daily": 63,
+     "delta": 79,
+     "delta_per_day": 79,
+     "avg_daily": 64,
      "next": {
       "target": 800000,
       "label": "80만",
-      "remaining": 64042,
-      "days": 1033,
-      "eta": "2029-10-29"
+      "remaining": 63963,
+      "days": 1000,
+      "eta": "2029-09-27"
      }
     },
     {
@@ -920,18 +925,18 @@
      "released": "2025-05-18",
      "link": "https://www.melon.com/song/detail.htm?songId=38958784",
      "inst": true,
-     "count": 722876,
-     "prev_count": 722808,
+     "count": 722956,
+     "prev_count": 722876,
      "carried": false,
-     "delta": 68,
-     "delta_per_day": 68,
-     "avg_daily": 67,
+     "delta": 80,
+     "delta_per_day": 80,
+     "avg_daily": 64,
      "next": {
       "target": 800000,
       "label": "80만",
-      "remaining": 77124,
-      "days": 1152,
-      "eta": "2030-02-25"
+      "remaining": 77044,
+      "days": 1204,
+      "eta": "2030-04-19"
      }
     },
     {
@@ -941,18 +946,18 @@
      "released": "2025-05-18",
      "link": "https://www.melon.com/song/detail.htm?songId=38958785",
      "inst": true,
-     "count": 720414,
-     "prev_count": 720343,
+     "count": 720494,
+     "prev_count": 720414,
      "carried": false,
-     "delta": 71,
-     "delta_per_day": 71,
-     "avg_daily": 63,
+     "delta": 80,
+     "delta_per_day": 80,
+     "avg_daily": 65,
      "next": {
       "target": 800000,
       "label": "80만",
-      "remaining": 79586,
-      "days": 1264,
-      "eta": "2030-06-17"
+      "remaining": 79506,
+      "days": 1224,
+      "eta": "2030-05-09"
      }
     },
     {
@@ -962,18 +967,18 @@
      "released": "2025-11-03",
      "link": "https://www.melon.com/song/detail.htm?songId=600406667",
      "inst": false,
-     "count": 25459111,
-     "prev_count": 25423215,
+     "count": 25494000,
+     "prev_count": 25459111,
      "carried": false,
-     "delta": 35896,
-     "delta_per_day": 35896,
-     "avg_daily": 37287,
+     "delta": 34889,
+     "delta_per_day": 34889,
+     "avg_daily": 36702,
      "next": {
       "target": 30000000,
       "label": "3천만",
-      "remaining": 4540889,
-      "days": 122,
-      "eta": "2027-05-02"
+      "remaining": 4506000,
+      "days": 123,
+      "eta": "2027-05-04"
      }
     },
     {
@@ -983,18 +988,18 @@
      "released": "2025-11-03",
      "link": "https://www.melon.com/song/detail.htm?songId=600406668",
      "inst": false,
-     "count": 23269268,
-     "prev_count": 23233094,
+     "count": 23304485,
+     "prev_count": 23269268,
      "carried": false,
-     "delta": 36174,
-     "delta_per_day": 36174,
-     "avg_daily": 36464,
+     "delta": 35217,
+     "delta_per_day": 35217,
+     "avg_daily": 35855,
      "next": {
       "target": 30000000,
       "label": "3천만",
-      "remaining": 6730732,
-      "days": 185,
-      "eta": "2027-07-04"
+      "remaining": 6695515,
+      "days": 187,
+      "eta": "2027-07-07"
      }
     },
     {
@@ -1004,18 +1009,18 @@
      "released": "2025-11-03",
      "link": "https://www.melon.com/song/detail.htm?songId=600406669",
      "inst": false,
-     "count": 10618065,
-     "prev_count": 10617318,
+     "count": 10618704,
+     "prev_count": 10618065,
      "carried": false,
-     "delta": 747,
-     "delta_per_day": 747,
-     "avg_daily": 2545,
+     "delta": 639,
+     "delta_per_day": 639,
+     "avg_daily": 2106,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 9381935,
-      "days": 3687,
-      "eta": "2037-02-03"
+      "remaining": 9381296,
+      "days": 4457,
+      "eta": "2039-03-16"
      }
     },
     {
@@ -1025,18 +1030,18 @@
      "released": "2025-11-03",
      "link": "https://www.melon.com/song/detail.htm?songId=600406670",
      "inst": false,
-     "count": 8683608,
-     "prev_count": 8680664,
+     "count": 8686442,
+     "prev_count": 8683608,
      "carried": false,
-     "delta": 2944,
-     "delta_per_day": 2944,
-     "avg_daily": 1276,
+     "delta": 2834,
+     "delta_per_day": 2834,
+     "avg_daily": 1588,
      "next": {
       "target": 9000000,
       "label": "900만",
-      "remaining": 316392,
-      "days": 248,
-      "eta": "2027-09-05"
+      "remaining": 313558,
+      "days": 198,
+      "eta": "2027-07-18"
      }
     },
     {
@@ -1046,18 +1051,18 @@
      "released": "2025-11-03",
      "link": "https://www.melon.com/song/detail.htm?songId=600406671",
      "inst": false,
-     "count": 8222340,
-     "prev_count": 8221605,
+     "count": 8223006,
+     "prev_count": 8222340,
      "carried": false,
-     "delta": 735,
-     "delta_per_day": 735,
-     "avg_daily": 2588,
+     "delta": 666,
+     "delta_per_day": 666,
+     "avg_daily": 2139,
      "next": {
       "target": 9000000,
       "label": "900만",
-      "remaining": 777660,
-      "days": 301,
-      "eta": "2027-10-28"
+      "remaining": 776994,
+      "days": 364,
+      "eta": "2027-12-31"
      }
     },
     {
@@ -1067,18 +1072,18 @@
      "released": "2025-11-03",
      "link": "https://www.melon.com/song/detail.htm?songId=600406672",
      "inst": true,
-     "count": 136931,
-     "prev_count": 136853,
+     "count": 137015,
+     "prev_count": 136931,
      "carried": false,
-     "delta": 78,
-     "delta_per_day": 78,
-     "avg_daily": 67,
+     "delta": 84,
+     "delta_per_day": 84,
+     "avg_daily": 69,
      "next": {
       "target": 200000,
       "label": "20만",
-      "remaining": 63069,
-      "days": 942,
-      "eta": "2029-07-30"
+      "remaining": 62985,
+      "days": 913,
+      "eta": "2029-07-02"
      }
     },
     {
@@ -1088,18 +1093,18 @@
      "released": "2025-11-03",
      "link": "https://www.melon.com/song/detail.htm?songId=600406673",
      "inst": true,
-     "count": 135835,
-     "prev_count": 135760,
+     "count": 135920,
+     "prev_count": 135835,
      "carried": false,
-     "delta": 75,
-     "delta_per_day": 75,
-     "avg_daily": 67,
+     "delta": 85,
+     "delta_per_day": 85,
+     "avg_daily": 69,
      "next": {
       "target": 200000,
       "label": "20만",
-      "remaining": 64165,
-      "days": 973,
-      "eta": "2029-08-30"
+      "remaining": 64080,
+      "days": 929,
+      "eta": "2029-07-18"
      }
     },
     {
@@ -1109,18 +1114,18 @@
      "released": "2025-12-19",
      "link": "https://www.melon.com/song/detail.htm?songId=600740747",
      "inst": false,
-     "count": 19376508,
-     "prev_count": 19347182,
+     "count": 19404816,
+     "prev_count": 19376508,
      "carried": false,
-     "delta": 29326,
-     "delta_per_day": 29326,
-     "avg_daily": 31582,
+     "delta": 28308,
+     "delta_per_day": 28308,
+     "avg_daily": 30792,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 623492,
+      "remaining": 595184,
       "days": 20,
-      "eta": "2027-01-20"
+      "eta": "2027-01-21"
      }
     },
     {
@@ -1130,18 +1135,18 @@
      "released": "2026-06-19",
      "link": "https://www.melon.com/song/detail.htm?songId=602294070",
      "inst": false,
-     "count": 14832396,
-     "prev_count": 14802403,
+     "count": 14861324,
+     "prev_count": 14832396,
      "carried": false,
-     "delta": 29993,
-     "delta_per_day": 29993,
-     "avg_daily": 31192,
+     "delta": 28928,
+     "delta_per_day": 28928,
+     "avg_daily": 30671,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 5167604,
-      "days": 166,
-      "eta": "2027-06-15"
+      "remaining": 5138676,
+      "days": 168,
+      "eta": "2027-06-18"
      }
     },
     {
@@ -1151,17 +1156,17 @@
      "released": "2026-11-09",
      "link": "https://www.melon.com/song/detail.htm?songId=603813507",
      "inst": false,
-     "count": 7828925,
-     "prev_count": 7770428,
+     "count": 7885406,
+     "prev_count": 7828925,
      "carried": false,
-     "delta": 58497,
-     "delta_per_day": 58497,
-     "avg_daily": 60577,
+     "delta": 56481,
+     "delta_per_day": 56481,
+     "avg_daily": 59199,
      "next": {
       "target": 8000000,
       "label": "800만",
-      "remaining": 171075,
-      "days": 3,
+      "remaining": 114594,
+      "days": 2,
       "eta": "2027-01-03"
      }
     },
@@ -1172,18 +1177,18 @@
      "released": "2026-11-09",
      "link": "https://www.melon.com/song/detail.htm?songId=603813508",
      "inst": false,
-     "count": 16809821,
-     "prev_count": 16616725,
+     "count": 16995103,
+     "prev_count": 16809821,
      "carried": false,
-     "delta": 193096,
-     "delta_per_day": 193096,
-     "avg_daily": 203415,
+     "delta": 185282,
+     "delta_per_day": 185282,
+     "avg_daily": 198057,
      "next": {
       "target": 20000000,
       "label": "2천만",
-      "remaining": 3190179,
+      "remaining": 3004897,
       "days": 16,
-      "eta": "2027-01-16"
+      "eta": "2027-01-17"
      }
     },
     {
@@ -1193,17 +1198,17 @@
      "released": "2026-11-09",
      "link": "https://www.melon.com/song/detail.htm?songId=603813509",
      "inst": false,
-     "count": 6300857,
-     "prev_count": 6249542,
+     "count": 6350703,
+     "prev_count": 6300857,
      "carried": false,
-     "delta": 51315,
-     "delta_per_day": 51315,
-     "avg_daily": 53414,
+     "delta": 49846,
+     "delta_per_day": 49846,
+     "avg_daily": 52223,
      "next": {
       "target": 7000000,
       "label": "700만",
-      "remaining": 699143,
-      "days": 14,
+      "remaining": 649297,
+      "days": 13,
       "eta": "2027-01-14"
      }
     },
@@ -1214,17 +1219,17 @@
      "released": "2026-11-09",
      "link": "https://www.melon.com/song/detail.htm?songId=603813510",
      "inst": false,
-     "count": 6280153,
-     "prev_count": 6227857,
+     "count": 6331027,
+     "prev_count": 6280153,
      "carried": false,
-     "delta": 52296,
-     "delta_per_day": 52296,
-     "avg_daily": 53580,
+     "delta": 50874,
+     "delta_per_day": 50874,
+     "avg_daily": 52551,
      "next": {
       "target": 7000000,
       "label": "700만",
-      "remaining": 719847,
-      "days": 14,
+      "remaining": 668973,
+      "days": 13,
       "eta": "2027-01-14"
      }
     },
@@ -1235,17 +1240,17 @@
      "released": "2026-11-09",
      "link": "https://www.melon.com/song/detail.htm?songId=603813511",
      "inst": false,
-     "count": 5019171,
-     "prev_count": 4972903,
+     "count": 5063844,
+     "prev_count": 5019171,
      "carried": false,
-     "delta": 46268,
-     "delta_per_day": 46268,
-     "avg_daily": 48292,
+     "delta": 44673,
+     "delta_per_day": 44673,
+     "avg_daily": 47069,
      "next": {
       "target": 6000000,
       "label": "600만",
-      "remaining": 980829,
-      "days": 21,
+      "remaining": 936156,
+      "days": 20,
       "eta": "2027-01-21"
      }
     }
@@ -1253,12 +1258,12 @@
   },
   {
    "name": "고세구 《NO CAT, NO LIFE!》",
-   "total": 14673532,
-   "prev_total": 14631873,
-   "prev_date": "2026-12-30",
+   "total": 14713780,
+   "prev_total": 14673532,
+   "prev_date": "2026-12-31",
    "gap_days": 1,
-   "delta": 41659,
-   "delta_per_day": 41659,
+   "delta": 40248,
+   "delta_per_day": 40248,
    "series": [
     {
      "date": "2026-11-25",
@@ -1444,38 +1449,43 @@
      "date": "2026-12-31",
      "at": "2026-12-31T23:46:59+09:00",
      "total": 14673532
+    },
+    {
+     "date": "2027-01-01",
+     "at": "2027-01-01T22:28:45+09:00",
+     "total": 14713780
     }
    ],
    "summary": {
-    "week": 297811,
-    "prev_week": 354111,
-    "month": 1690518,
-    "month_label": "12월",
-    "prev_month": null,
-    "prev_month_label": "11월"
+    "week": 289739,
+    "prev_week": 343112,
+    "month": 40248,
+    "month_label": "1월",
+    "prev_month": 1690518,
+    "prev_month_label": "12월"
    },
    "weekly": {
     "start": "2026-12-25",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "base_date": "2026-12-25",
-    "complete": false,
+    "complete": true,
     "partial": false,
-    "days": 6,
-    "gain": 249491,
-    "per_day": 41582,
+    "days": 7,
+    "gain": 289739,
+    "per_day": 41391,
     "prev_gain": 343112,
     "top": [
      {
       "title": "고양이가 세상을 구한다!",
-      "gain": 226258
+      "gain": 261276
      },
      {
       "title": "PUMP JUMP BUMP",
-      "gain": 13959
+      "gain": 17719
      },
      {
       "title": "Your Turn",
-      "gain": 9274
+      "gain": 10744
      }
     ]
    },
@@ -1484,7 +1494,7 @@
     {
      "album": "NO CAT, NO LIFE!",
      "released": "2026-09-28",
-     "total": 14673532,
+     "total": 14713780,
      "inst_total": 0,
      "songs": 3,
      "share": 1.0
@@ -1494,13 +1504,13 @@
    "focus": {
     "title": "고양이가 세상을 구한다!",
     "next": {
-     "target": 7000000,
-     "label": "700만",
-     "remaining": 17507,
-     "days": 1,
-     "eta": "2027-01-01"
+     "target": 8000000,
+     "label": "800만",
+     "remaining": 982489,
+     "days": 27,
+     "eta": "2027-01-28"
     },
-    "count": 6982493
+    "count": 7017511
    },
    "songs": [
     {
@@ -1510,18 +1520,18 @@
      "released": "2026-09-28",
      "link": "https://www.melon.com/song/detail.htm?songId=603093102",
      "inst": false,
-     "count": 6982493,
-     "prev_count": 6946066,
+     "count": 7017511,
+     "prev_count": 6982493,
      "carried": false,
-     "delta": 36427,
-     "delta_per_day": 36427,
-     "avg_daily": 38257,
+     "delta": 35018,
+     "delta_per_day": 35018,
+     "avg_daily": 37325,
      "next": {
-      "target": 7000000,
-      "label": "700만",
-      "remaining": 17507,
-      "days": 1,
-      "eta": "2027-01-01"
+      "target": 8000000,
+      "label": "800만",
+      "remaining": 982489,
+      "days": 27,
+      "eta": "2027-01-28"
      }
     },
     {
@@ -1531,18 +1541,18 @@
      "released": "2026-09-28",
      "link": "https://www.melon.com/song/detail.htm?songId=603093103",
      "inst": false,
-     "count": 3841299,
-     "prev_count": 3839860,
+     "count": 3842769,
+     "prev_count": 3841299,
      "carried": false,
-     "delta": 1439,
-     "delta_per_day": 1439,
-     "avg_daily": 2030,
+     "delta": 1470,
+     "delta_per_day": 1470,
+     "avg_daily": 1535,
      "next": {
       "target": 4000000,
       "label": "400만",
-      "remaining": 158701,
-      "days": 79,
-      "eta": "2027-03-20"
+      "remaining": 157231,
+      "days": 103,
+      "eta": "2027-04-14"
      }
     },
     {
@@ -1552,18 +1562,18 @@
      "released": "2026-09-28",
      "link": "https://www.melon.com/song/detail.htm?songId=603093104",
      "inst": false,
-     "count": 3849740,
-     "prev_count": 3845947,
+     "count": 3853500,
+     "prev_count": 3849740,
      "carried": false,
-     "delta": 3793,
-     "delta_per_day": 3793,
-     "avg_daily": 2257,
+     "delta": 3760,
+     "delta_per_day": 3760,
+     "avg_daily": 2531,
      "next": {
       "target": 4000000,
       "label": "400만",
-      "remaining": 150260,
-      "days": 67,
-      "eta": "2027-03-08"
+      "remaining": 146500,
+      "days": 58,
+      "eta": "2027-02-28"
      }
     }
    ]
